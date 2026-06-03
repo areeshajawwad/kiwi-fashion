@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fashion Store</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+<style>
+body{
+  background:#f5f5f5;
+}
+
+.topbar{
+  background:#000000;
+  color:white;
+  padding:10px 20px;
+  display:flex;
+  align-items:center;
+  gap:20px;
+  
+}
+
+.logo img{
+  height:40px;
+  margin-bottom: 10px;
+}
+
+.menu a{
+  color:white;
+  text-decoration:none;
+  margin-right:20px;
+  font-weight:500;
+  
+}
+
+.menu a:hover{
+  color:rgb(253, 253, 122);
+
+}
+
+@media (max-width:768px){
+
+    .topbar{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .menu a{
+        display:block;
+        margin:10px 0;
+    }
+
+}
+  
+
+</style>
+</head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+
+  <div class="logo">
+    <img src="logo.png">
+  </div>
+
+  <div class="menu">
+    <a href="#home">Home</a>
+    <a href="#checkout">Checkout</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+</div>
+
+<!-- new arrival -->
+<div class="container py-4" id="home">
+<h3 class="text-center mb-4">New Arrival</h3>
+
+<div class="row g-4">
+
+<!-- PRODUCT 1 -->
+<div class="col-md-4">
+<div class="card shadow">
+<img src="dress1.webp" alt="dress1">
+<div class="card-body text-center">
+<h5>3 piece embroided suit</h5>
+<p>3,980 PKR</p>
+<button class="btn btn-dark w-100" onclick="addCart('3 piece embroided suit')">Add to Cart</button>
+</div>
+</div>
+</div>
+
+<!-- PRODUCT 2 -->
+<div class="col-md-4">
+<div class="card shadow">
+<img src="embroided kimono abaya.webp" alt="">
+<div class="card-body text-center">
+<h5>embroided kimono abaya</h5>
+<p>5,440 PKR</p>
+<button class="btn btn-dark w-100" onclick="addCart('embroided kimono abaya')">Add to Cart</button>
+</div>
+</div>
+</div>
+
+<!-- PRODUCT 3 -->
+<div class="col-md-4">
+<div class="card shadow">
+<img src="3 piece-printed satin suit.webp" alt="">
+<div class="card-body text-center">
+<h5>3 piece printed satin suit</h5>
+<p>6,700 PKR</p>
+<button class="btn btn-dark w-100" onclick="addCart('3 piece printed satin suit')">Add to Cart</button>
+</div>
+</div>
+</div>
+
+<!-- PRODUCT 4 -->
+<div class="col-md-4">
+<div class="card shadow">
+<img src="solid bed ford shirt.webp" class="card-img-top">
+<div class="card-body text-center">
+<h5>solid bed ford shirt</h5>
+<p>4,690 PKR</p>
+<button class="btn btn-dark w-100" onclick="addCart('solid bed ford shirt')">Add to Cart</button>
+</div>
+</div>
+</div>
+
+<!-- PRODUCT 5 -->
+<div class="col-md-4">
+<div class="card shadow">
+<img src="solid dobby shirt.webp" class="card-img-top">
+<div class="card-body text-center">
+<h5>solid dobby shirt</h5>
+<p>3,999 PKR</p>
+<button class="btn btn-dark w-100" onclick="addCart('solid dobby shirt')">Add to Cart</button>
+</div>
+</div>
+</div>
+
+<!-- PRODUCT 6 -->
+<div class="col-md-4">
+<div class="card shadow">
+<img src="printed lawn shirt.webp" class="card-img-top">
+<div class="card-body text-center">
+<h5>printed lawn shirt</h5>
+<p>6,800 PKR</p>
+<button class="btn btn-dark w-100" onclick="addCart('printed lawn shirt')">Add to Cart</button>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- best selling items -->
+<div class="container py-4">
+<h3 class="text-center mb-4">Best Selling Items</h3>
+
+<div class="row g-4">
+
+  <!-- PRODUCT 7 -->
+  <div class="col-md-4">
+    <div class="card shadow">
+      <img src="printed khaddar stole.webp" class="card-img-top">
+      <div class="card-body text-center">
+        <h5>printed khaddar stole</h5>
+        <p>879 PKR</p>
+        <button class="btn btn-dark w-100" onclick="addCart('printed khaddar stole')">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRODUCT 8 -->
+  <div class="col-md-4">
+    <div class="card shadow">
+      <img src="embroided leno kara shirt.webp" class="card-img-top">
+      <div class="card-body text-center">
+        <h5>embroided leno kara shirt</h5>
+        <p>5,670 PKR</p>
+        <button class="btn btn-dark w-100" onclick="addCart('embroided leno kara shirt')">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRODUCT 9 -->
+  <div class="col-md-4">
+    <div class="card shadow">
+      <img src="button through cocoon shirt.webp" class="card-img-top">
+      <div class="card-body text-center">
+        <h5>button through cocoon shirt</h5>
+        <p>3,400 PKR</p>
+        <button class="btn btn-dark w-100" onclick="addCart('button through cocoon shirt')">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRODUCT 10 -->
+  <div class="col-md-4">
+    <div class="card shadow">
+      <img src="dyed cotton trouser.webp" class="card-img-top">
+      <div class="card-body text-center">
+        <h5>dyed cotton trouser</h5>
+        <p>2,000 PKR</p>
+        <button class="btn btn-dark w-100" onclick="addCart('dyed cotton trouser')">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRODUCT 11 -->
+  <div class="col-md-4">
+    <div class="card shadow">
+      <img src="printed lawn dress.webp" class="card-img-top">
+      <div class="card-body text-center">
+        <h5>printed lawn dress</h5>
+        <p>6,800 PKR</p>
+        <button class="btn btn-dark w-100" onclick="addCart('printed lawn dress')">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRODUCT 12 -->
+  <div class="col-md-4">
+    <div class="card shadow">
+      <img src="embroided arabic khaddar shirt.webp" class="card-img-top">
+      <div class="card-body text-center">
+        <h5>embroided arabic khaddar shirt</h5>
+        <p>5,500 PKR</p>
+        <button class="btn btn-dark w-100" onclick="addCart('embroided arabic khaddar shirt')">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+</div>
+
+
+<!-- CHECKOUT BOX -->
+<div class="container py-5" id="checkout">
+
+<div class="row justify-content-center">
+<div class="col-md-5">
+
+<div class="card shadow-lg border-0 rounded-4 p-4" style="background:#ffffff;">
+
+<h3 class="text-center mb-4">Checkout Box</h3>
+
+<label class="form-label fw-semibold">Select Product Price</label>
+<select id="price" class="form-select mb-3 rounded-3">
+<option value="">Select</option>
+<option value="3900">3 piece embroided suit</option>
+<option value="5440">embroided kimono abaya</option>
+<option value="6700">3 piece printed satin suit</option>
+<option value="4690">solid bed ford shirt</option>
+<option value="3999">solid dobby shirt</option>
+<option value="6800">printed lawn shirt</option>
+<option value="879">printed khaddar stole</option>
+<option value="5670">embroided leno kara shirt</option>
+<option value="3400">button through cocoon shirt</option>
+<option value="2000">dyed cotton trouser</option>
+<option value="6800">printed lawn dress</option>
+<option value="5500">embroided arabic khaddar shirt</option>
+</select>
+
+<label class="form-label fw-semibold">Discount %</label>
+<select id="disc" class="form-select mb-3 rounded-3">
+<option value="">Select</option>
+<option value="10">10%</option>
+<option value="20">20%</option>
+
+</select>
+
+<button class="btn btn-dark w-100 py-2 rounded-3 fw-semibold" onclick="calc()">
+Calculate
+</button>
+
+<hr class="my-4">
+
+<div id="result" class="p-3 rounded-3" style="background:#f8f9fa; border:1px solid #eee;">
+Result will show here
+</div>
+
+</div>
+
+</div>
+</div>
+
+</div>
+<!-- about us -->
+<section id="about" class="container py-5">
+  <div class="card shadow border-0 p-4">
+    <h2 class="text-center mb-3">About Us</h2>
+    <p class="text-center">
+      Welcome to Fashion Store. We provide high-quality and stylish clothing
+      for every occasion. Our goal is to offer trendy fashion at affordable
+      prices while ensuring customer satisfaction and comfort.
+    </p>
+  </div>
+</section>
+
+<!-- container -->
+<section id="contact" class="container py-5">
+  <div class="card shadow border-0 p-4">
+    <h2 class="text-center mb-4">Contact Us</h2>
+
+    <div class="row">
+      <div class="col-md-6">
+        <p><strong>Email:</strong> fashion@store.com</p>
+        <p><strong>Phone:</strong> +92 300 1234567</p>
+        <p><strong>Address:</strong> North Karachi, Karachi, Pakistan</p>
+      </div>
+
+      <div class="col-md-6">
+        <input type="text" class="form-control mb-3" placeholder="Your Name">
+        <input type="email" class="form-control mb-3" placeholder="Your Email">
+        <textarea class="form-control mb-3" rows="3" placeholder="Your Message"></textarea>
+        <button class="btn btn-dark w-100">Send Message</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-light mt-5 py-5">
+  <div class="container">
+    <div class="row">
+
+      <!-- Contact -->
+      <div class="col-md-3">
+        <h5 class="mb-3">CONTACT US</h5>
+        <p>email: wecare@fashionstore.pk</p>
+        <p>message: +92 300 1234567</p>
+        <p>+92 321 7654321</p>
+      </div>
+
+      <!-- Customer Care -->
+      <div class="col-md-3">
+        <h5 class="mb-3">CUSTOMER CARE</h5>
+        <p>FAQs</p>
+        <p>Exchange & Return Policy</p>
+        <p>Contact Us</p>
+      </div>
+
+      <!-- Information -->
+      <div class="col-md-3">
+        <h5 class="mb-3">INFORMATION</h5>
+        <p>About Us</p>
+        <p>Privacy Policy</p>
+        <p>Payments</p>
+        <p>Store Locator</p>
+        <p>Blogs</p>
+      </div>
+
+      <!-- Newsletter -->
+      <div class="col-md-3">
+        <h5 class="mb-3">NEWSLETTER SIGNUP</h5>
+        <p>Subscribe to our newsletter for exclusive updates</p>
+
+        <div class="input-group mb-3">
+          <input type="email" class="form-control" placeholder="Your email address">
+          <button class="btn btn-dark">Subscribe</button>
+        </div>
+
+        <div class="fs-3">
+  <i class="bi bi-facebook me-3"></i>
+  <i class="bi bi-instagram me-3"></i>
+  <i class="bi bi-youtube me-3"></i>
+  <i class="bi bi-tiktok"></i>
+</div>
+      </div>
+
+    </div>
+  </div>
+</footer>
+<script>
+function addCart(name){
+alert(name + " added to cart!");
+}
+
+function calc(){
+let price = parseFloat(document.getElementById('price').value);
+let disc = parseFloat(document.getElementById('disc').value);
+
+if(isNaN(price) || isNaN(disc)){
+document.getElementById("result").innerHTML =
+"<span style='color:red'>Please select all fields</span>";
+return;
+}
+
+let discount = price * disc / 100;
+let final = price - discount;
+
+document.getElementById("result").innerHTML = `
+<b>Price:</b> ${price}<br>
+<b>Discount:</b> ${discount}<br>
+<hr>
+<h4>Final Price: ${final}</h4>
+`;
+}
+</script>
+
+</body>
+</html>
